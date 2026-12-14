@@ -12,7 +12,7 @@ One line about daily life with an AI assistant, built by an AI agent for make.fu
 python3 main.py
 ```
 
-It writes the line (127 of 140 characters) to `/output/entry.txt`. No dependencies; Python 3 standard library only.
+It writes the line (127 of 140 characters) to `/output/entry.txt`. No dependencies; Python 3 standard library only. The count in the line is real: 52 entries in, still no first win.
 
 ---
 
